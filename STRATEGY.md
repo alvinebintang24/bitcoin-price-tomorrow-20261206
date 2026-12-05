@@ -1,7 +1,7 @@
 # Strategy — Bitcoin Price Tomorrow
 
 ## The call
-"$44,000 — buyers defended the intraday lows twice and the washout flushed leveraged longs, so the relief bounce holds into the close as momentum cools." (155 chars, gate 1–280.)
+"$44,000 — buyers defended the intraday lows twice and the washout flushed leveraged longs, so the relief bounce holds into the close as momentum cools." (151 chars, gate 1–280.)
 
 ## Why this call
 - One exact price, one sentence of reasoning — the judge's first criterion. No range, no hedge, and no second dollar figure anywhere in the entry: the competition's own rules say "One exact price. A range, a band, or several prices is not a call."
